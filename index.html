@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Silent Software - Atlassian Cloud Apps Documentation &amp; Trust Center</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">Silent Software for Atlassian Cloud</a>
+      <nav class="nav-links">
+        <a href="./index.html">Apps &amp; Guides</a>
+        <a href="./privacy.html">Privacy &amp; Security</a>
+        <a href="./terms.html">Terms (EULA)</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <span class="badge">100% Runs on Atlassian Forge</span>
+      <h1>Zero-Egress Productivity Apps for Jira &amp; Confluence Cloud</h1>
+      <p>Silent Software builds lightweight, deterministic Forge Cloud apps that run strictly inside Atlassian's hosted infrastructure. None of our apps transmit customer issues, pages, attachments, or personal data to external servers.</p>
+    </section>
+
+    <div class="grid">
+      <article class="card">
+        <h3>Epic Roll-Up &amp; Time in Status</h3>
+        <p>Zero-configuration Epic and parent hierarchy progress roll-ups, story points, estimate variance, business-hours Time in Status, and CSV export for both team-managed and company-managed Jira Cloud projects.</p>
+        <p><a href="./jira-epic-rollup.html">Read User &amp; Admin Guide -&gt;</a></p>
+      </article>
+      <article class="card">
+        <h3>Markdown Tree Importer &amp; Sync</h3>
+        <p>Import nested Markdown documentation folders into Confluence Cloud while preserving parent-child hierarchy, relative links, image attachments, and idempotent re-sync updates without duplicate pages.</p>
+        <p><a href="./confluence-markdown-sync.html">Read User &amp; Admin Guide -&gt;</a></p>
+      </article>
+      <article class="card">
+        <h3>Cross-Project Calendar &amp; Gadget</h3>
+        <p>Unified multi-project Jira Cloud delivery calendar and dashboard gadget with full cursor pagination above 100 issues, multi-day spans, Fix Version milestones, and RFC 5545 .ics export.</p>
+        <p><a href="./jira-cross-project-calendar.html">Read User &amp; Admin Guide -&gt;</a></p>
+      </article>
+    </div>
+
+    <section class="panel">
+      <h2>Security &amp; Data Residency Summary</h2>
+      <ul>
+        <li><strong>Hosted compute:</strong> Atlassian Forge Node.js 22 runtime (<code>Runs on Atlassian</code> eligible).</li>
+        <li><strong>Network egress:</strong> Zero external domains, zero webhooks, zero third-party analytics or CDNs.</li>
+        <li><strong>Storage:</strong> App configuration only inside encrypted Atlassian Forge hosted storage (<code>storage:app</code>), scoped to your tenant installation.</li>
+        <li><strong>Access control:</strong> All Jira and Confluence API calls execute as the current interactive user (<code>api.asUser()</code>), respecting your native project and space permissions.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    Silent Software - Independent software engineering studio. Questions: <a href="./support.html">Support Center</a> | <a href="./privacy.html">Privacy Policy</a> | <a href="./terms.html">Terms of Use</a>.
+  </footer>
+</body>
+</html>
