@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Epic Roll-Up &amp; Time in Status - User Guide</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">Silent Software for Atlassian Cloud</a>
+      <nav class="nav-links">
+        <a href="./index.html">Apps &amp; Guides</a>
+        <a href="./privacy.html">Privacy &amp; Security</a>
+        <a href="./terms.html">Terms (EULA)</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="panel">
+      <span class="badge">Jira Cloud Issue Panel - Runs on Atlassian</span>
+      <h1>Epic Roll-Up &amp; Time in Status - User Guide</h1>
+      <p>Instant hierarchy roll-ups for Epics, Stories, Tasks, and Sub-tasks across both team-managed and company-managed Jira Cloud projects with zero workflow post-functions or custom JQL setup.</p>
+
+      <h2>Quick Start</h2>
+      <ol>
+        <li>Install <strong>Epic Roll-Up &amp; Time in Status</strong> from Atlassian Marketplace.</li>
+        <li>Open any Epic or parent issue in Jira Cloud and click the <strong>Epic Roll-Up &amp; Time in Status</strong> panel button under the issue summary.</li>
+        <li>Review live completion percentages, Story Points, logged vs remaining hours, schedule variance, and the active bottleneck status.</li>
+        <li>Switch between <strong>Business Hours (Mon-Fri 09:00-17:00)</strong> in your local IANA timezone and <strong>24/7 Calendar Time</strong> at the top-right selector.</li>
+        <li>Click <strong>Export CSV</strong> to download a spreadsheet-safe report for stakeholder reviews.</li>
+      </ol>
+
+      <h2>How Hierarchy Discovery Works</h2>
+      <p>The app queries Jira Cloud REST API v3 cursor search using unified <code>parent in (...)</code> hierarchy traversal (with automatic fallback when legacy <code>Epic Link</code> fields are absent in team-managed projects), rolling up multi-level child issues and sub-tasks without double-counting parent estimates.</p>
+
+      <h2>Permissions &amp; Privacy</h2>
+      <ul>
+        <li><code>read:jira-work</code> - reads child issues and status changelogs strictly as the viewing user.</li>
+        <li><code>storage:app</code> - stores working-hours preferences inside Atlassian Forge storage.</li>
+        <li>Zero external network egress.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    Silent Software | <a href="./index.html">Documentation Home</a> | <a href="./privacy.html">Privacy Policy</a> | <a href="./support.html">Support</a>
+  </footer>
+</body>
+</html>
