@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Markdown Tree Importer &amp; Sync - User Guide</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">Silent Software for Atlassian Cloud</a>
+      <nav class="nav-links">
+        <a href="./index.html">Apps &amp; Guides</a>
+        <a href="./privacy.html">Privacy &amp; Security</a>
+        <a href="./terms.html">Terms (EULA)</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="panel">
+      <span class="badge">Confluence Cloud Space Tool &amp; Page Action - Runs on Atlassian</span>
+      <h1>Markdown Tree Importer &amp; Sync - User Guide</h1>
+      <p>Publish nested Markdown documentation folders into Confluence Cloud with real parent-child page hierarchy, native image attachments, rewritten internal links, and idempotent re-sync updates.</p>
+
+      <h2>Importing &amp; Re-Syncing a Folder</h2>
+      <ol>
+        <li>Open your target Confluence Space and select <strong>Markdown Tree Importer &amp; Sync</strong> in the Space sidebar.</li>
+        <li>Choose a local documentation folder containing <code>.md</code> files and relative images (<code>.png</code>, <code>.jpg</code>, <code>.svg</code>, <code>.gif</code>, <code>.webp</code>, <code>.pdf</code>).</li>
+        <li>Optionally enter a root parent Page ID to nest the imported tree under an existing page.</li>
+        <li>Click <strong>Preview Hierarchy Plan</strong> to inspect every planned <code>CREATE</code>, <code>UPDATE</code>, or <code>UNCHANGED</code> page before writing anything.</li>
+        <li>Click <strong>Sync Tree to Confluence</strong>. Subsequent runs update only modified pages by SHA-256 content + attachment hash without creating duplicate pages.</li>
+      </ol>
+
+      <h2>Exporting a Confluence Page as Markdown</h2>
+      <p>On any Confluence page, open the <code>...</code> actions menu and click <strong>Export Page as Markdown</strong>, or use the export button inside the importer view to convert Confluence Storage XHTML tables, code blocks, headings, and attachment images back to clean Markdown.</p>
+
+      <h2>Frontmatter Support</h2>
+      <p>YAML frontmatter keys <code>title: Custom Title</code> and <code>labels: [architecture, runbook]</code> are automatically applied to the target Confluence page.</p>
+    </section>
+  </main>
+  <footer>
+    Silent Software | <a href="./index.html">Documentation Home</a> | <a href="./privacy.html">Privacy Policy</a> | <a href="./support.html">Support</a>
+  </footer>
+</body>
+</html>
