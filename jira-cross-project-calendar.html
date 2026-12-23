@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cross-Project Calendar &amp; Dashboard Gadget - User Guide</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">Silent Software for Atlassian Cloud</a>
+      <nav class="nav-links">
+        <a href="./index.html">Apps &amp; Guides</a>
+        <a href="./privacy.html">Privacy &amp; Security</a>
+        <a href="./terms.html">Terms (EULA)</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="panel">
+      <span class="badge">Jira Cloud Global Page &amp; Dashboard Gadget - Runs on Atlassian</span>
+      <h1>Cross-Project Calendar &amp; Dashboard Gadget - User Guide</h1>
+      <p>Visualize multi-project Jira Cloud schedules, multi-day issue spans, overdue items, and Fix Version release dates in one calendar without legacy 100-issue truncation.</p>
+
+      <h2>Quick Start</h2>
+      <ol>
+        <li>Open <strong>Apps -&gt; Cross-Project Calendar</strong> in Jira Cloud, or add the <strong>Cross-Project Issue &amp; Release Calendar</strong> gadget to any Jira Dashboard.</li>
+        <li>Enter comma-separated project keys or names (spaces and special characters are quoted safely) and an optional JQL filter such as <code>statusCategory != Done</code>.</li>
+        <li>Click <strong>Load Calendar</strong> to view multi-day start-to-due spans, Fix Version milestones, and overdue indicators across the full month grid.</li>
+        <li>Click <strong>Export .ics</strong> to download a standards-compliant RFC 5545 calendar file for Outlook, Apple Calendar, or Google Calendar.</li>
+      </ol>
+
+      <h2>Permissions &amp; Privacy</h2>
+      <ul>
+        <li><code>read:jira-work</code> - loads filtered issues and project versions using cursor-paginated Jira Cloud REST v3 search.</li>
+        <li><code>write:jira-work</code> - updates start/due dates only when an authorized user triggers issue rescheduling.</li>
+        <li><code>storage:app</code> - saves reusable calendar filter profiles inside Forge storage.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    Silent Software | <a href="./index.html">Documentation Home</a> | <a href="./privacy.html">Privacy Policy</a> | <a href="./support.html">Support</a>
+  </footer>
+</body>
+</html>
