@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy &amp; Security Statement - Silent Software</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./index.html">Silent Software for Atlassian Cloud</a>
+      <nav class="nav-links">
+        <a href="./index.html">Apps &amp; Guides</a>
+        <a href="./privacy.html">Privacy &amp; Security</a>
+        <a href="./terms.html">Terms (EULA)</a>
+        <a href="./support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="panel">
+      <span class="badge">Effective Date: 2026-12-23</span>
+      <h1>Privacy Policy &amp; Data Security Statement</h1>
+      <p>This Privacy Policy applies to all Atlassian Marketplace Cloud applications published by <strong>Silent Software</strong>, including <em>Epic Roll-Up &amp; Time in Status</em>, <em>Markdown Tree Importer &amp; Sync</em>, and <em>Cross-Project Calendar &amp; Dashboard Gadget</em>.</p>
+
+      <h2>1. Zero External Data Egress (Runs on Atlassian)</h2>
+      <p>All Silent Software Marketplace apps are built exclusively on the Atlassian Forge platform with zero external network permissions (no <code>external</code> or <code>remotes</code> declarations in <code>manifest.yml</code>) and strict self-contained <code>Content-Security-Policy</code> headers (<code>default-src 'self'</code>).</p>
+      <ul>
+        <li>We do not operate external application servers or databases for app runtime processing.</li>
+        <li>Customer Jira issues, Confluence pages, attachments, comments, user names, and email addresses never leave Atlassian Cloud infrastructure.</li>
+        <li>We do not embed third-party analytics, tracking pixels, telemetry SDKs, or external CDN scripts.</li>
+      </ul>
+
+      <h2>2. Data Processed Within Your Atlassian Tenant</h2>
+      <p>When an authenticated user opens one of our modules, the Forge function reads and, where requested by the user, updates Jira or Confluence content via <code>api.asUser()</code> strictly within that user's existing Atlassian permission boundary:</p>
+      <table>
+        <thead>
+          <tr><th>Application</th><th>Tenant Data Accessed in Memory</th><th>Persisted in Forge App Storage (<code>storage:app</code>)</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Epic Roll-Up &amp; Time in Status</td>
+            <td>Issue hierarchy summaries, status changelogs, story points, time tracking estimates, assignee display names.</td>
+            <td>Working-hours calendar settings (mode, IANA timezone, work hours, optional story-point custom field ID).</td>
+          </tr>
+          <tr>
+            <td>Markdown Tree Importer &amp; Sync</td>
+            <td>Uploaded Markdown files/images and target Confluence space pages, labels, and attachments.</td>
+            <td>Per-space sync index mapping relative Markdown paths to Confluence Page IDs and SHA-256 content hashes.</td>
+          </tr>
+          <tr>
+            <td>Cross-Project Calendar &amp; Gadget</td>
+            <td>Filtered Jira issue dates, summaries, statuses, and project Fix Version release dates.</td>
+            <td>Saved calendar filter profile definitions (profile name, project keys, custom JQL string, date field IDs).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Billing &amp; Support Data</h2>
+      <p>Licensing and billing are processed directly by Atlassian through <em>Paid via Atlassian</em>. Silent Software receives standard Marketplace partner transaction summaries provided by Atlassian. If you contact our support email or issue tracker, we use the contact details and diagnostic information you voluntarily share solely to resolve your support request and delete support correspondence upon request.</p>
+
+      <h2>4. Data Retention, Residency &amp; Deletion</h2>
+      <p>App configuration stored in Forge <code>storage:app</code> remains inside Atlassian's managed Forge storage layer scoped to your Cloud installation. Uninstalling an app immediately revokes runtime access; final scheduled purge of Forge-hosted <code>storage:app</code> data follows Atlassian's platform retention schedule. Site administrators may also clear saved profiles/settings in-app before uninstalling or email <a href="mailto:silentstudiopress@gmail.com"><code>silentstudiopress@gmail.com</code></a> for assisted deletion instructions.</p>
+
+      <h2>5. Contact</h2>
+      <p>For privacy, security, or GDPR/CCPA inquiries, contact Silent Software via the channels listed on our <a href="./support.html">Support page</a>.</p>
+    </section>
+  </main>
+  <footer>
+    Silent Software | <a href="./index.html">Documentation Home</a> | <a href="./terms.html">Terms of Use</a> | <a href="./support.html">Support</a>
+  </footer>
+</body>
+</html>
